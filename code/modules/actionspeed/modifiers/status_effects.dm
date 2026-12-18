@@ -29,5 +29,10 @@
 /datum/actionspeed_modifier/status_effect/midas_blight/gold
 	multiplicative_slowdown = 2
 
+<<<<<<< HEAD
 /datum/actionspeed_modifier/status_effect/sandevistan
 	multiplicative_slowdown = -0.5
+=======
+/datum/actionspeed_modifier/status_effect/drowsy
+	multiplicative_slowdown = 0.2
+>>>>>>> 483a16c98a18a5290b3815ef166a7301e8b2f0a1
